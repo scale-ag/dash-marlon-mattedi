@@ -1,19 +1,19 @@
 {
-  "gerado_em": "01/01/2027 07:19",
-  "hoje": "2027-01-01",
+  "gerado_em": "02/01/2027 06:38",
+  "hoje": "2027-01-02",
   "periodo_dados": {
     "de": "2026-09-01",
-    "ate": "2026-12-31"
+    "ate": "2027-01-01"
   },
   "metas": {
     "cac": 200.0,
     "roas": 1.24
   },
-  "ticket_medio_geral": 224.57,
+  "ticket_medio_geral": 223.74,
   "periodos": {
     "hoje": {
-      "de": "2027-01-01",
-      "ate": "2027-01-01",
+      "de": "2027-01-02",
+      "ate": "2027-01-02",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
@@ -61,16 +61,16 @@
       "piores_anuncios": []
     },
     "ontem": {
-      "de": "2026-12-31",
-      "ate": "2026-12-31",
+      "de": "2027-01-01",
+      "ate": "2027-01-01",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
         "cliques": 0.0,
         "pv": 0.0,
         "ck": 0.0,
-        "vendas": 3,
-        "fat": 390.63,
+        "vendas": 4,
+        "fat": 403.22,
         "cpm": null,
         "ctr": null,
         "cpc": null,
@@ -82,7 +82,7 @@
         "convlp": null,
         "cac": 0.0,
         "roas": null,
-        "ticket": 130.21
+        "ticket": 100.8
       },
       "ads": {
         "gasto": 0.0,
@@ -110,16 +110,16 @@
       "piores_anuncios": []
     },
     "3d": {
-      "de": "2026-12-30",
-      "ate": "2027-01-01",
+      "de": "2026-12-31",
+      "ate": "2027-01-02",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
         "cliques": 0.0,
         "pv": 0.0,
         "ck": 0.0,
-        "vendas": 6,
-        "fat": 989.22,
+        "vendas": 7,
+        "fat": 793.85,
         "cpm": null,
         "ctr": null,
         "cpc": null,
@@ -131,7 +131,7 @@
         "convlp": null,
         "cac": 0.0,
         "roas": null,
-        "ticket": 164.87
+        "ticket": 113.41
       },
       "ads": {
         "gasto": 0.0,
@@ -159,16 +159,16 @@
       "piores_anuncios": []
     },
     "7d": {
-      "de": "2026-12-26",
-      "ate": "2027-01-01",
+      "de": "2026-12-27",
+      "ate": "2027-01-02",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
         "cliques": 0.0,
         "pv": 0.0,
         "ck": 0.0,
-        "vendas": 17,
-        "fat": 3634.78,
+        "vendas": 15,
+        "fat": 2793.8,
         "cpm": null,
         "ctr": null,
         "cpc": null,
@@ -180,7 +180,7 @@
         "convlp": null,
         "cac": 0.0,
         "roas": null,
-        "ticket": 213.81
+        "ticket": 186.25
       },
       "ads": {
         "gasto": 0.0,
@@ -208,8 +208,8 @@
       "piores_anuncios": []
     },
     "14d": {
-      "de": "2026-12-19",
-      "ate": "2027-01-01",
+      "de": "2026-12-20",
+      "ate": "2027-01-02",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
@@ -217,7 +217,7 @@
         "pv": 0.0,
         "ck": 0.0,
         "vendas": 38,
-        "fat": 7441.77,
+        "fat": 6948.71,
         "cpm": null,
         "ctr": null,
         "cpc": null,
@@ -229,7 +229,7 @@
         "convlp": null,
         "cac": 0.0,
         "roas": null,
-        "ticket": 195.84
+        "ticket": 182.86
       },
       "ads": {
         "gasto": 0.0,
@@ -257,16 +257,16 @@
       "piores_anuncios": []
     },
     "30d": {
-      "de": "2026-12-03",
-      "ate": "2027-01-01",
+      "de": "2026-12-04",
+      "ate": "2027-01-02",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
         "cliques": 0.0,
         "pv": 0.0,
         "ck": 0.0,
-        "vendas": 102,
-        "fat": 20203.6,
+        "vendas": 100,
+        "fat": 19328.44,
         "cpm": null,
         "ctr": null,
         "cpc": null,
@@ -278,7 +278,7 @@
         "convlp": null,
         "cac": 0.0,
         "roas": null,
-        "ticket": 198.07
+        "ticket": 193.28
       },
       "ads": {
         "gasto": 0.0,
@@ -307,15 +307,15 @@
     },
     "mes": {
       "de": "2027-01-01",
-      "ate": "2027-01-01",
+      "ate": "2027-01-02",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
         "cliques": 0.0,
         "pv": 0.0,
         "ck": 0.0,
-        "vendas": 0,
-        "fat": 0.0,
+        "vendas": 4,
+        "fat": 403.22,
         "cpm": null,
         "ctr": null,
         "cpc": null,
@@ -325,9 +325,9 @@
         "vischk": null,
         "convchk": null,
         "convlp": null,
-        "cac": null,
+        "cac": 0.0,
         "roas": null,
-        "ticket": null
+        "ticket": 100.8
       },
       "ads": {
         "gasto": 0.0,
@@ -405,15 +405,15 @@
     },
     "todo": {
       "de": "2026-09-01",
-      "ate": "2026-12-31",
+      "ate": "2027-01-01",
       "total": {
         "gasto": 8273.16,
         "impr": 172031.0,
         "cliques": 2020.0,
         "pv": 551.0,
         "ck": 120.0,
-        "vendas": 593,
-        "fat": 133170.37,
+        "vendas": 597,
+        "fat": 133573.59,
         "cpm": 48.09,
         "ctr": 0.0117,
         "cpc": 4.1,
@@ -423,9 +423,9 @@
         "vischk": 0.2178,
         "convchk": 0.1917,
         "convlp": 0.0417,
-        "cac": 13.95,
-        "roas": 16.1,
-        "ticket": 224.57
+        "cac": 13.86,
+        "roas": 16.15,
+        "ticket": 223.74
       },
       "ads": {
         "gasto": 8273.16,
